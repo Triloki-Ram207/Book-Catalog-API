@@ -7,7 +7,7 @@ dotenv.config();
 
 export const signup = async (req, res) => {
   try {
-    console.log(req.file);
+    // console.log(req.file);
     const { name, password, email, role } = req.body;
     // Validate input
     if (!name || !password || !email) {
